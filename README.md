@@ -6,7 +6,8 @@ Repository: `https://github.com/mukulthapa-dev/class9-ai-python-project`
 
 ## How to Run Locally
 ```bash
-python "program 1.py"```
+python "program 1.py"
+```
 
 ## Index
 
